@@ -112,7 +112,7 @@ Make sure you have installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/AgriTools.git
+git clone https://github.com/anshulpatidar012/Agritools.git
 ```
 
 ### 2. Navigate to the Project Directory
